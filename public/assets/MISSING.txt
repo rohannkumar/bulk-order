@@ -1,0 +1,11 @@
+Export these from Figma and save them here with these exact names. The app picks them up automatically.
+
+icon-cameras.svg  icon-plan.svg  icon-sensors.svg  icon-protection.svg
+shipping.svg      guarantee.png
+swatch-cam-v4-white.png    swatch-cam-v4-grey.png    swatch-cam-v4-black.png
+swatch-cam-pan-white.png   swatch-cam-pan-black.png
+swatch-floodlight-white.png  swatch-floodlight-black.png
+swatch-battery-cam-white.png swatch-battery-cam-black.png
+
+The product photos already here are 1x renders. For sharp images on retina screens,
+export them at 2x and overwrite the files with the same names.
